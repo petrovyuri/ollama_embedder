@@ -1,0 +1,94 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  exclude:
+    - "build/**"
+    - "assets/**"
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/*.gen.dart"
+    - "**/*.gr.dart"
+    - "**/*.config.dart"
+    - "**/generated/**"
+    - "**/*.lock"
+    - "**/app_services/aurora/**"
+  errors:
+    avoid_dynamic_calls: error
+    avoid_returning_null_for_future: error
+    avoid_slow_async_io: warning
+    avoid_type_to_string: warning
+    cancel_subscriptions: error
+    close_sinks: error
+    comment_references: warning
+    always_declare_return_types: error
+    avoid_bool_literals_in_conditional_expressions: warning
+    avoid_return_types_on_setters: warning
+    avoid_returning_null: warning
+    avoid_setters_without_getters: error
+    avoid_void_async: error
+    constant_identifier_names: error
+    unnecessary_new: warning
+
+linter:
+  rules:
+    - always_put_required_named_parameters_first
+    - always_use_package_imports
+    - curly_braces_in_flow_control_structures
+    - directives_ordering
+    - prefer_single_quotes
+    - slash_for_doc_comments
+    - sort_constructors_first
+    - avoid_catching_errors
+    - await_only_futures
+    - control_flow_in_finally
+    - empty_catches
+    - hash_and_equals
+    - only_throw_errors
+    - test_types_in_equals
+    - unrelated_type_equality_checks
+    - use_rethrow_when_possible
+    - discarded_futures
+    - unawaited_futures
+    - avoid_equals_and_hash_code_on_mutable_classes
+    - prefer_const_constructors
+    - prefer_const_constructors_in_immutables
+    - prefer_const_literals_to_create_immutables
+    - prefer_final_fields
+    - prefer_final_in_for_each
+    - prefer_final_locals
+    - parameter_assignments
+    - use_super_parameters
+    - combinators_ordering
+    - implicit_call_tearoffs
+    - matching_super_parameters
+    - use_enums
+    - avoid_escaping_inner_quotes
+    - avoid_field_initializers_in_const_classes
+    - avoid_implementing_value_types
+    - avoid_positional_boolean_parameters
+    - avoid_private_typedef_functions
+    - avoid_redundant_argument_values
+    - avoid_returning_this
+    - cascade_invocations
+    - deprecated_consistency
+    - leading_newlines_in_multiline_strings
+    - no_literal_bool_comparisons
+    - no_runtimeType_toString
+    - prefer_asserts_with_message
+    - prefer_constructors_over_static_methods
+    - comment_references
+    - avoid_init_to_null
+    - prefer_if_null_operators
+    - prefer_interpolation_to_compose_strings
+    - prefer_is_empty
+    - prefer_is_not_empty
+    - use_is_even_rather_than_modulo
+    - use_setters_to_change_properties
+    - use_string_buffers
+    - use_to_and_as_if_applicable
+    - avoid_return_types_on_setters
+    - unnecessary_const
+    - unnecessary_new
+    - unnecessary_this
+    - unnecessary_parenthesis
+    - avoid_print
